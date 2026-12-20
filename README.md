@@ -1,13 +1,27 @@
 # Fərid Axundzadə
 
-I build practical tools around energy and data. My recent hackathon projects explore how household utility readings and industrial sensor data can support everyday decisions.
+I build software for energy, data and interactive web projects. I work across the stack, from preparing sensor data and testing models to building APIs and interfaces people can use.
 
 ## Selected projects
 
-| Project | What it does |
-| --- | --- |
-| **EvEnerji · CECECO Hackathon** | Helps households in Azerbaijan track electricity, gas and water usage. The Next.js and TypeScript app includes a full-year synthetic replay and an interface in Azerbaijani, English, Uzbek and Turkish. |
-| **PetroNova · SOCAR Hackathon** | Uses well sensor data to estimate oil, water and gas rates and analyse pressure buildup across 10 gas-lifted wells. The project combines a Python data pipeline with a Flask dashboard. |
-| **Ravelina** | A virtual styling studio with a 3D mannequin, garment previews and a visual style quiz. It offers an Azerbaijani and English interface and uses local weather in its outfit suggestions. |
+### [EvEnerji](https://github.com/faridakhundzada01-boop/EvEnerji)
 
-I work across the stack, from preparing data and analysing it to building interfaces that make the results easier to use.
+**CECECO Hackathon · Next.js and TypeScript**
+
+Helps households in Azerbaijan track electricity, gas and water use. The demo replays a year of synthetic utility data and supports Azerbaijani, English, Uzbek and Turkish.
+
+[Open the live demo](https://dulcet-sorbet-1a66de.netlify.app/demo/)
+
+### [PetroNova](https://github.com/faridakhundzada01-boop/PetroNova)
+
+**SOCAR Hackathon · Python and Flask**
+
+Estimates oil, water and gas flow rates from well sensor data and analyses pressure buildup across 10 gas-lifted wells. A Flask dashboard presents the results of the Python data pipeline.
+
+### [Ravelina](https://github.com/faridakhundzada01-boop/Ravelina)
+
+**React, TypeScript and FastAPI**
+
+An Azerbaijani and English virtual styling studio with an interactive 3D mannequin, garment previews and a visual style quiz. Outfit suggestions take local weather into account.
+
+[Get the standalone HTML preview](https://github.com/faridakhundzada01-boop/Ravelina/blob/dev/docs/Ravelina-static.html)
