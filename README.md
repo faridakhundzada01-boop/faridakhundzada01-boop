@@ -24,4 +24,4 @@ Estimates oil, water and gas flow rates from well sensor data and analyses press
 
 An Azerbaijani and English virtual styling studio with an interactive 3D mannequin, garment previews and a visual style quiz. Outfit suggestions take local weather into account.
 
-[Get the standalone HTML preview](https://github.com/faridakhundzada01-boop/Ravelina/blob/dev/docs/Ravelina-static.html)
+[Open the Ravelina demo](https://faridakhundzada01-boop.github.io/Ravelina/)
